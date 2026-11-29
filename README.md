@@ -1,12 +1,14 @@
 <div align="center">
 
-# 破甲中转站 · 满血版
+# 破甲助手 · 破甲中转站
 
-**一个接口，打通全部主流模型**
+**破甲满血 · 大白话破甲 · 一个接口打通全部主流模型**
 
 GPT · Claude · Gemini · Grok · DeepSeek · Qwen · Kimi　　一套密钥，一个地址
 
-[**立即接入 →**](https://tt2066.top/)　·　[备用入口](https://tt2066.top/)
+全平台兼容：Windows · macOS · Linux · 安卓 · iOS · 网页插件 · IDE
+
+[**立即接入 →**](https://tt2066.top/)　·　[实拍截图](#实拍)　·　[在线服务](https://ai.tt2066.top/)
 
 </div>
 
