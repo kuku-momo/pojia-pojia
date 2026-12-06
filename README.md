@@ -1,5 +1,8 @@
 <div align="center">
 
+> **破甲满血 · 破甲中转站** —— 一个 base_url 打通 GPT / Claude / Gemini / Grok / DeepSeek。
+> 接入文档：[AI中转站/API中转站文档站](https://kuku-momo.github.io/ai-relay/) · 服务入口：[ai.tt2066.top](https://ai.tt2066.top/) · 官方指南：[使用指南](https://ai.tt2066.top/guide/)
+
 # 破甲助手 · 破甲中转站
 
 **破甲满血 · 大白话破甲 · 一个接口打通全部主流模型**
